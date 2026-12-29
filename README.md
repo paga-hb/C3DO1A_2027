@@ -79,7 +79,9 @@ Now you can follow the instructions in the notebook to set up the development en
 
 ## Note
 
-If you are on one of the university's virtual machines, you can open **Visual Studio Code (VSCode)** via the main menu: `Applications` $\rightarrow$ `Development` $\rightarrow$ `Visual Studio Code`
+If you are on one of the university's virtual machines, you can open **Visual Studio Code (VSCode)** by clicking on the bottom left icon in the desktop's left margin, then searching for **Visual Studio Code** in the search field at top of the window.
+
+![](workshop1/notebook_images/software.png)
 
 When you start **Visual Studio Code (VSCode)** on one of the university's virtual machines, you might be prompted to enter your **virtual machine user's password**.
 
