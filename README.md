@@ -83,4 +83,4 @@ If you are on one of the university's virtual machines, you can open **Visual St
 
 When you start **Visual Studio Code (VSCode)** on one of the university's virtual machines, you might be prompted to enter your **virtual machine user's password** to create a new keyring.
 
-![](workshop1/notebook_images/keyring.png)
+![](workshop1/notebook_images/auth.png)
