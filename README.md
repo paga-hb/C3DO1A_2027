@@ -56,7 +56,7 @@ Create a GitHub, Docker and Azure for Students account (if you don't already hav
 
 ## Course Repository
 
-When you have installed the software above, open a **terminal** and clone the GitHub repository [C3DO1A_2026](https://github.com/paga-hb/C3DO1A_2027) to your computer, and create a Python environment.
+When you have installed the software above, open a **terminal** and clone the GitHub repository [C3DO1A_2027](https://github.com/paga-hb/C3DO1A_2027) to your computer, and create a Python environment.
 
 **Note:** If you are on one of the universitiy's virtual machines, you can open a **terminal** via the main menu: `Applications` $\rightarrow$ `Terminal Emulator`
 
@@ -81,6 +81,6 @@ Now you can follow the instructions in the notebook to set up the development en
 
 If you are on one of the university's virtual machines, you can open **Visual Studio Code (VSCode)** via the main menu: `Applications` $\rightarrow$ `Development` $\rightarrow$ `Visual Studio Code`
 
-When you start **Visual Studio Code (VSCode)** on one of the university's virtual machines, you will be prompted to enter your **virtual machine user's password** to create a new keyring.
+When you start **Visual Studio Code (VSCode)** on one of the university's virtual machines, you might be prompted to enter your **virtual machine user's password** to create a new keyring.
 
 ![](workshop1/notebook_images/keyring.png)
