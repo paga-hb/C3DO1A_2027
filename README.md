@@ -81,6 +81,6 @@ Now you can follow the instructions in the notebook to set up the development en
 
 If you are on one of the university's virtual machines, you can open **Visual Studio Code (VSCode)** via the main menu: `Applications` $\rightarrow$ `Development` $\rightarrow$ `Visual Studio Code`
 
-When you start **Visual Studio Code (VSCode)** on one of the university's virtual machines, you might be prompted to enter your **virtual machine user's password** to create a new keyring.
+When you start **Visual Studio Code (VSCode)** on one of the university's virtual machines, you might be prompted to enter your **virtual machine user's password**.
 
 ![](workshop1/notebook_images/auth.png)
